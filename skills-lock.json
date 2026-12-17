@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "skills": {
+    "actions-and-utilities": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/actions-and-utilities/SKILL.md",
+      "computedHash": "4a0229959e5333c14daeae1bc548914fd9d21761f9fca70b6213e7f0175a0413"
+    },
+    "animations": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/animations/SKILL.md",
+      "computedHash": "2eb3241b380b39198f0a5fc3d8f750671e0983a2c5e540db4a19e7b79557efbf"
+    },
+    "audio-and-sound": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/audio-and-sound/SKILL.md",
+      "computedHash": "4f8cce82f442bab366f8c665599b58aff2fc23e8f6ccc945cb1792729954d8ee"
+    },
+    "cameras": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/cameras/SKILL.md",
+      "computedHash": "63bbea97ef381f68d2987b5a794672f76b419e592c75e2d412ecb118bb7826bf"
+    },
+    "curves-and-paths": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/curves-and-paths/SKILL.md",
+      "computedHash": "b727813938d371b4ddf2aac6eef744b0df9a5aeefdae1f6b63b6947b9a0eab7c"
+    },
+    "custom-rendering": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/custom-rendering/SKILL.md",
+      "computedHash": "fd8d4e58e4d15fe7d7802f2e08e56dcc98e398238034505a339a1fe1e89c78dc"
+    },
+    "data-manager": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/data-manager/SKILL.md",
+      "computedHash": "272add91bc3b5e758129e6173b4ed265acccaf0fc65d6f2ba53e02d84883d719"
+    },
+    "events-system": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/events-system/SKILL.md",
+      "computedHash": "08d1612d2e7697386f3df3667823765abe4b03f5a714f8792d33e456a07a9eeb"
+    },
+    "filters-and-postfx": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/filters-and-postfx/SKILL.md",
+      "computedHash": "dcd34428539294b18554069aec9922e79e723af5e7d7a3a097ed7ab5c3700040"
+    },
+    "game-object-components": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/game-object-components/SKILL.md",
+      "computedHash": "313bb82a866f541ba0b92bed1bf18b9ddbb4117f8ceacddfc1edbee0f995b086"
+    },
+    "game-setup-and-config": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/game-setup-and-config/SKILL.md",
+      "computedHash": "c2478898a35e5fd648e8f7b14b8c6c11e174c5c89e13fec4237d3ab494821134"
+    },
+    "geometry-and-math": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/geometry-and-math/SKILL.md",
+      "computedHash": "c306b0608da3d75ef65df7ee1dbb18d3fef7057270734d225c12082e5afc84f9"
+    },
+    "graphics-and-shapes": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/graphics-and-shapes/SKILL.md",
+      "computedHash": "0001f86d7294a65256525201dbc8dca0b65d5be82395389042baa1435c66eebe"
+    },
+    "groups-and-containers": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/groups-and-containers/SKILL.md",
+      "computedHash": "1855fed861e55df5c34da597b55563cbccf5faeabec584968a6d9cc216592e8b"
+    },
+    "input-keyboard-mouse-touch": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/input-keyboard-mouse-touch/SKILL.md",
+      "computedHash": "9de66ac05823eef72482e43127668799f4c020dde70d599500369f54daf4660d"
+    },
+    "lighting": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/lighting/SKILL.md",
+      "computedHash": "35c68402408ac7e0609de6cf66e9a9b6b8411a20776b4f8336abb86977826e76"
+    },
+    "loading-assets": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/loading-assets/SKILL.md",
+      "computedHash": "64b3df9d41a103d738af1567b848442ba596a1b76cd936f7ac347ad9d7a21147"
+    },
+    "masks-and-stencils": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/masks-and-stencils/SKILL.md",
+      "computedHash": "d5a99fd7c7da6bf20f0dc4977416ef3c22ade52fad4b7e01422f8caf6b60bc36"
+    },
+    "particles": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/particles/SKILL.md",
+      "computedHash": "7e32701c64b5ab71f85ca0fd5b36c53807168369849ae3ab389526adb2515792"
+    },
+    "phaser4-core": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/phaser4-core/SKILL.md",
+      "computedHash": "392d728f9d1ae33cd4333024a3c2371a7126da4d00e9339dae5331a2d03e74ca"
+    },
+    "physics-arcade": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/physics-arcade/SKILL.md",
+      "computedHash": "0774e53861f5ed88a8f00437f7097d21b271fcb463509941052387906ed57b97"
+    },
+    "physics-matter": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/physics-matter/SKILL.md",
+      "computedHash": "e5d11e56edc568a9ab91ee496832fc10a12621e9ec839ac166f1754010bd24cf"
+    },
+    "render-textures": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/render-textures/SKILL.md",
+      "computedHash": "941b6e88835d522c3f918ab7a84c03f2e98e288e804ce60542041cb8d3d674f1"
+    },
+    "scale-and-responsive": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/scale-and-responsive/SKILL.md",
+      "computedHash": "ff039b1c1ca8bc079a52e86198f2939bcdd2508d53f2957176556c49f4bd3331"
+    },
+    "scenes": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/scenes/SKILL.md",
+      "computedHash": "0d24f24256ca62900ce36b9b57b500d0e29ce99877953c69dd546cb61964ed1b"
+    },
+    "sprites-and-images": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/sprites-and-images/SKILL.md",
+      "computedHash": "b09549badb743506f94a228f8c2a7c59f9a0161e95f13bbc5ad2ef3b48949a47"
+    },
+    "text-and-bitmaptext": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/text-and-bitmaptext/SKILL.md",
+      "computedHash": "a7d964347a143eb9834b3fb35d0d9592562772dd75825387dcb1e28a8e2f37ae"
+    },
+    "tilemaps": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/tilemaps/SKILL.md",
+      "computedHash": "437d52423ff10a2955ebc2910bf1ca1b270a82f26c0e060a90ccf7694a80ed0d"
+    },
+    "time-and-timers": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/time-and-timers/SKILL.md",
+      "computedHash": "15aa407151cea125dc3d33007863bae7dc30581bcca650c253a433af32c43435"
+    },
+    "tweens": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/tweens/SKILL.md",
+      "computedHash": "b20db0f93dcf1a557c66a5aa742eb6cad22109430a11f27da4a4f20a0d09ff87"
+    },
+    "v3-to-v4-migration": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/v3-to-v4-migration/SKILL.md",
+      "computedHash": "c86f8d601df966338c8b79d661b8f518f845f826405d9d1d1dfab60e43e5a368"
+    },
+    "v4-new-features": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/v4-new-features/SKILL.md",
+      "computedHash": "d412e275ae1b402c0715e3c578250b0af8394eff78858df1163c159222d87a93"
+    },
+    "world3d": {
+      "source": "phaserjs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/world3d/SKILL.md",
+      "computedHash": "0a5c9ffc10ebae701b77a6fb6e51deaa22cc3fc62f874155a1af4ea465047504"
+    }
+  }
+}
